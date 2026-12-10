@@ -1,0 +1,56 @@
+Personal Learning and Non-Commercial Use License
+个人学习与非商业使用许可协议
+
+Copyright (c) 2026 SeaHeart001. All rights reserved.
+
+--------------------------------------------------------------------------------
+中文说明（Chinese Summary）
+--------------------------------------------------------------------------------
+本项目《海克斯大乱斗选卡助手（Hextech ARAM Helper CN）》源码及相关构建脚本仅限用于
+「个人学习、技术研究与非商业性个人自用」。
+
+在保留本版权声明与归属信息的前提下，允许你：
+1. 查看、下载、编译并运行本项目的源码或官方 Release 产物，用于个人学习与非商业用途；
+2. 在个人研究范围内对本地副本进行修改、调试与测试。
+
+未经版权持有人书面许可，严禁任何形式的以下行为：
+1. 将本项目源码、打包后的可执行文件（.exe）或衍生作品用于任何商业用途（包括但不限于
+   出售、收费分发、付费代装、付费会员绑定、广告变现、引流售卖或整合进商业产品/服务）；
+2. 以商业盈利或商业推广为目的进行二次分发或再打包发布。
+
+第三方数据与依赖声明：
+- 本项目内置及同步的统计数据部分改编自 `github.com/czgreat/aramhex-data`，遵循其原协议
+  CC BY-NC 4.0（署名-非商业性使用 4.0 国际），同样严禁商业用途；
+- 本项目使用的开源第三方库各自保留其原有开源协议，详见 `THIRD_PARTY_NOTICES.md`。
+
+免责声明：
+本软件按“现状（AS IS）”提供，不作任何明示或暗示的担保。使用本软件所产生的任何风险
+（包括但不限于游戏客户端兼容、网络拉取失败或账号风险）均由使用者自行承担，作者不对
+任何直接或间接损失负责。
+
+--------------------------------------------------------------------------------
+English Terms
+--------------------------------------------------------------------------------
+Permission is hereby granted to view, download, compile, modify locally, and use
+the source code and accompanying files of this project solely for personal,
+educational, and non-commercial purposes, subject to the following conditions:
+
+1. Attribution: The above copyright notice, this license notice, and all
+   third-party notices in `THIRD_PARTY_NOTICES.md` shall be retained in all copies
+   or substantial portions of the software.
+2. Non-Commercial Restriction: You may NOT use, sell, rent, lease, sublicense,
+   monetize, bundle with paid products/services, or commercially redistribute
+   this software, its compiled binaries, or any derivative works without prior
+   written permission from the copyright holder.
+3. Third-Party Components & Data: Bundled or synced datasets and third-party
+   libraries remain subject to their respective licenses (including CC BY-NC 4.0
+   for `czgreat/aramhex-data` and LGPLv3/MIT/BSD/Apache-2.0 for Python packages),
+   as detailed in `THIRD_PARTY_NOTICES.md`.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

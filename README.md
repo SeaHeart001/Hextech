@@ -43,6 +43,10 @@ powershell -ExecutionPolicy Bypass -File .\build_exe.ps1
 
 ---
 
-## 数据来源与许可
-- 国服胜率与出装统计：`github.com/czgreat/aramhex-data`（**CC BY-NC 4.0**，仅个人非商用使用与改编）
-- 词库与英雄/装备元数据：CommunityDragon / Riot DataDragon
+## 许可协议、数据来源与免责声明
+- **本项目许可**：仅限**个人学习、技术研究与非商业自用**，禁止任何商业使用或收费二次分发，详见 [LICENSE](LICENSE)。
+- **数据来源与第三方组件**：
+  - 国服胜率与出装统计：`github.com/czgreat/aramhex-data`（**CC BY-NC 4.0**，非商用并保留署名与改编说明）
+  - 词库与英雄/装备元数据：CommunityDragon / Riot DataDragon
+  - 第三方开源依赖（PySide6 LGPLv3、WinRT/mss/rapidfuzz MIT 等）完整清单见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- **官方免责声明**：Hextech ARAM Helper CN isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
