@@ -1,0 +1,18 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# PyInstaller build artifacts (60MB+ binary & temp files)
+build/
+dist/
+*.log
+
+# Local IDE / OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

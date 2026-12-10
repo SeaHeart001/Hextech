@@ -1,0 +1,15 @@
+PySide6-Essentials>=6.7.0
+mss>=9.0.1
+Pillow>=10.0.0
+numpy>=1.26.0
+rapidfuzz>=3.9.0
+requests>=2.31.0
+pyinstaller>=6.6.0
+pytest>=8.0.0
+winrt-runtime>=3.0.0
+winrt-Windows.Foundation>=3.0.0
+winrt-Windows.Foundation.Collections>=3.0.0
+winrt-Windows.Globalization>=3.0.0
+winrt-Windows.Graphics.Imaging>=3.0.0
+winrt-Windows.Media.Ocr>=3.0.0
+winrt-Windows.Storage.Streams>=3.0.0
